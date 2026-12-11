@@ -43,4 +43,17 @@ export const buildTaskStandardFlatIndexMetadatas = ({
     twentyStandardApplicationId,
     now,
   }),
+  livePositionIndex: createStandardIndexFlatMetadata({
+    objectName,
+    workspaceId,
+    context: {
+      indexName: 'livePositionIndex',
+      relatedFieldNames: ['position'],
+      indexWhereClause: '"deletedAt" IS NULL',
+    },
+    standardObjectMetadataRelatedEntityIds,
+    dependencyFlatEntityMaps,
+    twentyStandardApplicationId,
+    now,
+  }),
 });

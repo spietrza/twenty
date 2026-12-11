@@ -11,8 +11,10 @@ import { UpdateViewAndDashboardBuildingSkillsToolArgumentsCommand } from 'src/da
 import { UpdateSkillsToNameReferencesCommand } from 'src/database/commands/upgrade-version-command/2-72/2-72-workspace-command-1796993010517-update-skills-to-name-references.command';
 import { RepointDomainsCommandMenuItemCommand } from 'src/database/commands/upgrade-version-command/2-72/2-72-workspace-command-1796914068000-repoint-domains-command-menu-item.command';
 import { SortInboxThreadViewsByLastActivityCommand } from 'src/database/commands/upgrade-version-command/2-72/2-72-workspace-command-1797007564608-sort-inbox-thread-views-by-last-activity.command';
+import { BackfillTaskLivePositionIndexCommand } from 'src/database/commands/upgrade-version-command/2-72/2-72-workspace-command-1797011000000-backfill-task-live-position-index.command';
 import { ApplicationModule } from 'src/engine/core-modules/application/application.module';
 import { FeatureFlagModule } from 'src/engine/core-modules/feature-flag/feature-flag.module';
+import { WorkspaceSchemaManagerModule } from 'src/engine/twenty-orm/workspace-schema-manager/workspace-schema-manager.module';
 import { WorkspaceCacheModule } from 'src/engine/workspace-cache/workspace-cache.module';
 import { WorkspaceMigrationModule } from 'src/engine/workspace-manager/workspace-migration/workspace-migration.module';
 
@@ -23,6 +25,7 @@ import { WorkspaceMigrationModule } from 'src/engine/workspace-manager/workspace
     WorkspaceCacheModule,
     WorkspaceIteratorModule,
     WorkspaceMigrationModule,
+    WorkspaceSchemaManagerModule,
   ],
   providers: [
     SyncCallStandardObjectsCommand,
@@ -35,6 +38,7 @@ import { WorkspaceMigrationModule } from 'src/engine/workspace-manager/workspace
     CopyCommandMenuItemRulesToTreesCommand,
     RepointDomainsCommandMenuItemCommand,
     SortInboxThreadViewsByLastActivityCommand,
+    BackfillTaskLivePositionIndexCommand,
   ],
 })
 export class V2_72_UpgradeVersionCommandModule {}

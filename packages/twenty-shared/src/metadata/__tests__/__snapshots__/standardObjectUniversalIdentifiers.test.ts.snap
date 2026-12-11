@@ -4036,6 +4036,9 @@ exports[`STANDARD_OBJECTS universal identifiers should never change without an e
       "assigneeIdIndex": {
         "universalIdentifier": "f48fa3b1-0cec-44da-a9e5-f8a5e766637e",
       },
+      "livePositionIndex": {
+        "universalIdentifier": "5f0c2b8e-3d1a-4e6f-9a47-8b2c1d7e6a93",
+      },
       "searchVectorGinIndex": {
         "universalIdentifier": "a86b32b3-01d3-4302-a152-8b7f247db7b4",
       },

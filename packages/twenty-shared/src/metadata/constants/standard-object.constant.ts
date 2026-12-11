@@ -1221,6 +1221,9 @@ export const STANDARD_OBJECTS = {
       searchVectorGinIndex: {
         universalIdentifier: 'a86b32b3-01d3-4302-a152-8b7f247db7b4',
       },
+      livePositionIndex: {
+        universalIdentifier: '5f0c2b8e-3d1a-4e6f-9a47-8b2c1d7e6a93',
+      },
     },
     views: {
       allTasks: buildStandardObjectIndexView({
